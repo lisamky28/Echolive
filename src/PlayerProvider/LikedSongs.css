@@ -1,0 +1,58 @@
+.liked-page {
+  padding: 30px;
+}
+
+.liked-page h2 {
+  margin-bottom: 20px;
+}
+
+.liked-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.liked-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255,255,255,0.06);
+  padding: 12px 16px;
+  border-radius: 14px;
+}
+
+.liked-item img {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+}
+
+.liked-item .info {
+  flex: 1;
+}
+
+.liked-item h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.liked-item p {
+  margin: 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.liked-item button {
+  background: #a855f7;
+  border: none;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  color: #9ca3af;
+}
